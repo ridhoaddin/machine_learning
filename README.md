@@ -32,14 +32,14 @@ Repository ini berisi latihan dan tugas mata kuliah Machine Learning Semester 3.
 
 ```text
 machine_learning/
-├── notebooks/
-│   ├── mandiri/       # Daftar tugas mandiri
-│   └── praktikum/     # Daftar notebook praktikum
+├── assets/
+│   └── images/        # Gambar dan aset visual
 ├── data/
 │   ├── raw/           # Dataset mentah
 │   └── processed/     # Dataset hasil pengolahan
-├── assets/
-│   └── images/        # Gambar dan aset visual
+├── notebooks/
+│   ├── mandiri/       # Daftar tugas mandiri
+│   └── praktikum/     # Daftar notebook praktikum
 ├── requirements.txt
 └── README.md
 ```
