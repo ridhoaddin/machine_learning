@@ -12,7 +12,7 @@ Kumpulan notebook mata kuliah Machine Learning yang mencakup statistika, probabi
 
 ## Tentang Repository
 
-Repository ini berisi hasil latihan dan tugas mata kuliah Machine Learning Semester 3. Materi terbagi menjadi:
+Repository ini berisi latihan dan tugas mata kuliah Machine Learning Semester 3.
 
 - **Praktikum** — latihan pembelajaran di kelas.
 - **Mandiri** — tugas yang dikerjakan secara mandiri.
@@ -33,18 +33,18 @@ Repository ini berisi hasil latihan dan tugas mata kuliah Machine Learning Semes
 ```text
 machine_learning/
 ├── notebooks/
-│   ├── mandiri/
-│   └── praktikum/
+│   ├── mandiri/       # Daftar tugas mandiri
+│   └── praktikum/     # Daftar notebook praktikum
 ├── data/
-│   ├── raw/
-│   └── processed/
+│   ├── raw/           # Dataset mentah
+│   └── processed/     # Dataset hasil pengolahan
 ├── assets/
-│   └── images/
+│   └── images/        # Gambar dan aset visual
 ├── requirements.txt
 └── README.md
 ```
 
-> Saat ini struktur folder aktif sedang dirapikan. Jalur notebook lama akan dipindahkan ke folder `notebooks/praktikum` atau `notebooks/mandiri` berdasarkan jenisnya.
+Notebook tetap tersimpan di root repository sementara. Folder dalam `notebooks/` berisi indeks agar materi dapat ditemukan berdasarkan jenis dan urutan.
 
 ## Teknologi
 
@@ -59,11 +59,6 @@ machine_learning/
 ## Menjalankan Repository
 
 ```bash
-# Clone repository
-git clone https://github.com/ridhoaddin/machine_learning.git
-cd machine_learning
-
-# Buat dan aktifkan virtual environment
 python -m venv .venv
 
 # Windows
@@ -72,11 +67,6 @@ python -m venv .venv
 # macOS/Linux
 source .venv/bin/activate
 
-# Install dependency
 pip install -r requirements.txt
-
-# Jalankan Jupyter
 jupyter notebook
 ```
-
-Beberapa notebook menggunakan dataset eksternal. Pastikan dataset tersedia pada path yang sama atau sesuaikan path pada notebook sebelum dijalankan.
