@@ -19,14 +19,18 @@ Repository ini berisi latihan dan tugas mata kuliah Machine Learning Semester 3.
 
 ## Materi
 
-- Statistika dan Probabilitas
-- Regresi Linear dan Regresi Logistik
-- Decision Tree dan Random Forest
-- Support Vector Machine
-- Naive Bayes dan K-Nearest Neighbors
-- K-Means Clustering
-- Principal Component Analysis
-- Artificial Neural Network
+| Topik | Yang Dipelajari |
+|-------|-----------------|
+| **Statistik & Probabilitas** | Dasar statistik deskriptif, distribusi data, dan probabilitas sebagai fondasi ML |
+| **Regresi Linear** | Memprediksi nilai kontinu, evaluasi model (MSE, RMSE, R²) |
+| **Regresi Logistik** | Klasifikasi biner, probabilitas kelas, confusion matrix |
+| **Decision Tree** | Model klasifikasi berbasis aturan pohon keputusan |
+| **Random Forest** | Ensemble dari banyak decision tree untuk hasil yang lebih stabil |
+| **Support Vector Machine (SVM)** | Klasifikasi dengan hyperplane dan kernel |
+| **Naive Bayes** | Klasifikasi probabilistik berdasarkan teorema Bayes |
+| **K-Nearest Neighbors (KNN)** | Klasifikasi berdasarkan kedekatan data (jarak) |
+| **K-Means** | Clustering data tanpa label (unsupervised learning) |
+| **Artificial Neural Network (ANN)** | Jaringan saraf tiruan: layer, bobot, fungsi aktivasi, dan proses pelatihan (backpropagation) |
 
 ## Struktur Repository
 
