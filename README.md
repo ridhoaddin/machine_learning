@@ -1,9 +1,8 @@
 <div align="center">
 
-# 🤖 Machine Learning
+# Machine Learning
 
-Kumpulan kode, eksperimen, dan latihan mata kuliah **Machine Learning** (Semester 3)
-dalam bentuk Jupyter Notebook.
+Kumpulan notebook mata kuliah Machine Learning yang mencakup statistika, probabilitas, regresi, klasifikasi, clustering, PCA, dan Artificial Neural Network.
 
 ![Python](https://img.shields.io/badge/Python-3.x-blue?logo=python&logoColor=white)
 ![Jupyter](https://img.shields.io/badge/Jupyter-Notebook-orange?logo=jupyter&logoColor=white)
@@ -11,82 +10,73 @@ dalam bentuk Jupyter Notebook.
 
 </div>
 
----
+## Tentang Repository
 
-## 📖 Tentang Repository
+Repository ini berisi hasil latihan dan tugas mata kuliah Machine Learning Semester 3. Materi terbagi menjadi:
 
-Repository ini berisi hasil belajar saya di mata kuliah Machine Learning, mulai dari dasar statistik dan probabilitas, model regresi, klasifikasi, clustering, sampai reduksi dimensi. Setiap notebook memuat kode Python, pengolahan data, visualisasi, dan analisis hasil model.
+- **Praktikum** — latihan pembelajaran di kelas.
+- **Mandiri** — tugas yang dikerjakan secara mandiri.
 
-Materi dibagi menjadi dua jenis:
+## Materi
 
-- **Praktikum**: latihan langsung di kelas, dikerjakan bertahap dari konsep sampai implementasi.
-- **Mandiri**: tugas yang dikerjakan sendiri untuk memperdalam materi.
+- Statistika dan Probabilitas
+- Regresi Linear dan Regresi Logistik
+- Decision Tree dan Random Forest
+- Support Vector Machine
+- Naive Bayes dan K-Nearest Neighbors
+- K-Means Clustering
+- Principal Component Analysis
+- Artificial Neural Network
 
-## 🧠 Materi yang Dibahas
+## Struktur Repository
 
-| Topik | Yang Dipelajari |
-|-------|-----------------|
-| **Statistik & Probabilitas** | Dasar statistik deskriptif, distribusi data, dan probabilitas sebagai fondasi ML |
-| **Regresi Linear** | Memprediksi nilai kontinu, evaluasi model (MSE, RMSE, R²) |
-| **Regresi Logistik** | Klasifikasi biner, probabilitas kelas, confusion matrix |
-| **Decision Tree** | Model klasifikasi berbasis aturan pohon keputusan |
-| **Random Forest** | Ensemble dari banyak decision tree untuk hasil yang lebih stabil |
-| **Support Vector Machine (SVM)** | Klasifikasi dengan hyperplane dan kernel |
-| **Naive Bayes** | Klasifikasi probabilistik berdasarkan teorema Bayes |
-| **K-Nearest Neighbors (KNN)** | Klasifikasi berdasarkan kedekatan data (jarak) |
-| **K-Means** | Clustering data tanpa label (unsupervised learning) |
-| **Principal Component Analysis (PCA)** | Reduksi dimensi data sambil mempertahankan informasi terpenting |
-| **Artificial Neural Network (ANN)** | Jaringan saraf tiruan: layer, bobot, fungsi aktivasi, dan proses pelatihan (backpropagation) |
-
-## 🔄 Alur Kerja di Setiap Notebook
-
-1. Memuat dan melihat data (*data loading & exploration*)
-2. Pembersihan dan persiapan data (*preprocessing*)
-3. Membagi data latih dan data uji
-4. Melatih model
-5. Evaluasi dan visualisasi hasil
-6. Analisis dan kesimpulan
-
-## 📂 Struktur Konten
-
-```
+```text
 machine_learning/
-├── Mandiri 02 – 13     → tugas mandiri (statistik, regresi, tree, SVM, Naive Bayes, ANN)
-├── Praktikum 01 – 13   → latihan praktikum (dasar sampai clustering dan neural network)
+├── notebooks/
+│   ├── mandiri/
+│   └── praktikum/
+├── data/
+│   ├── raw/
+│   └── processed/
+├── assets/
+│   └── images/
+├── requirements.txt
 └── README.md
 ```
 
-Nama file mengikuti pola `Praktikum<nomor>_<topik>.ipynb` dan `Mandiri<nomor>_<topik>.ipynb`.
+> Saat ini struktur folder aktif sedang dirapikan. Jalur notebook lama akan dipindahkan ke folder `notebooks/praktikum` atau `notebooks/mandiri` berdasarkan jenisnya.
 
-## 🛠️ Teknologi
+## Teknologi
 
-- **Python 3**
-- **Jupyter Notebook / Google Colab**
-- **NumPy** dan **Pandas** untuk pengolahan data
-- **Matplotlib** dan **Seaborn** untuk visualisasi
-- **scikit-learn** untuk membangun dan mengevaluasi model
+- Python 3
+- Jupyter Notebook
+- NumPy
+- Pandas
+- Matplotlib
+- Seaborn
+- scikit-learn
 
-## 🚀 Cara Menjalankan
+## Menjalankan Repository
 
-1. Clone repository
-   ```bash
-   git clone https://github.com/ridhoaddin/machine_learning.git
-   cd machine_learning
-   ```
-2. Install library yang dibutuhkan
-   ```bash
-   pip install numpy pandas matplotlib seaborn scikit-learn jupyter
-   ```
-3. Buka notebook
-   ```bash
-   jupyter notebook
-   ```
-   Atau upload file `.ipynb` ke [Google Colab](https://colab.research.google.com/) tanpa perlu install apa pun.
+```bash
+# Clone repository
+git clone https://github.com/ridhoaddin/machine_learning.git
+cd machine_learning
 
-> 💡 Beberapa notebook memakai dataset tertentu. Pastikan file datanya ada di folder yang sama atau sesuaikan path di dalam kode.
+# Buat dan aktifkan virtual environment
+python -m venv .venv
 
----
+# Windows
+.venv\Scripts\activate
 
-<div align="center">
-⭐ Kalau repository ini membantu, silakan beri star!
-</div>
+# macOS/Linux
+source .venv/bin/activate
+
+# Install dependency
+pip install -r requirements.txt
+
+# Jalankan Jupyter
+jupyter notebook
+```
+
+Beberapa notebook menggunakan dataset eksternal. Pastikan dataset tersedia pada path yang sama atau sesuaikan path pada notebook sebelum dijalankan.
