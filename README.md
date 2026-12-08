@@ -15,7 +15,7 @@ dalam bentuk Jupyter Notebook.
 
 ## 📖 Tentang Repository
 
-Repository ini berisi hasil belajar saya di mata kuliah Machine Learning, mulai dari dasar statistik dan probabilitas, model regresi, klasifikasi, sampai clustering. Setiap notebook memuat kode Python, pengolahan data, visualisasi, dan analisis hasil model.
+Repository ini berisi hasil belajar saya di mata kuliah Machine Learning, mulai dari dasar statistik dan probabilitas, model regresi, klasifikasi, sampai clustering,reduksi dimensi. Setiap notebook memuat kode Python, pengolahan data, visualisasi, dan analisis hasil model.
 
 Materi dibagi menjadi dua jenis:
 
@@ -35,6 +35,7 @@ Materi dibagi menjadi dua jenis:
 | **Naive Bayes** | Klasifikasi probabilistik berdasarkan teorema Bayes |
 | **K-Nearest Neighbors (KNN)** | Klasifikasi berdasarkan kedekatan data (jarak) |
 | **K-Means** | Clustering data tanpa label (unsupervised learning) |
+| **Principal Component Analysis (PCA)** | Reduksi dimensi data sambil mempertahankan informasi terpenting |
 
 ## 🔄 Alur Kerja di Setiap Notebook
 
