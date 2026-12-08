@@ -83,11 +83,6 @@ Nama file mengikuti pola `Praktikum<nomor>_<topik>.ipynb` dan `Mandiri<nomor>_<t
 
 > 💡 Beberapa notebook memakai dataset tertentu. Pastikan file datanya ada di folder yang sama atau sesuaikan path di dalam kode.
 
-## 👤 Penulis
-
-**Ridho Addin**
-Mahasiswa, mata kuliah Machine Learning, Semester 3.
-
 ---
 
 <div align="center">
