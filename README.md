@@ -32,6 +32,16 @@ Repository ini berisi latihan dan tugas mata kuliah Machine Learning Semester 3.
 | **K-Means** | Clustering data tanpa label (unsupervised learning) |
 | **Artificial Neural Network (ANN)** | Jaringan saraf tiruan: layer, bobot, fungsi aktivasi, dan proses pelatihan (backpropagation) |
 
+## Alur Kerja di Setiap Notebook
+
+1. Memuat dan melihat data (*data loading & exploration*)
+2. Pembersihan dan persiapan data (*preprocessing*)
+3. Membagi data latih dan data uji
+4. Melatih model
+5. Evaluasi dan visualisasi hasil
+6. Analisis dan kesimpulan
+
+
 ## Struktur Repository
 
 ```text
