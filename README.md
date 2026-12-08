@@ -62,15 +62,25 @@ Notebook tetap tersimpan di root repository sementara. Folder dalam `notebooks/`
 
 ## Menjalankan Repository
 
-```bash
-python -m venv .venv
+1. Clone repository
+   ```bash
+   git clone https://github.com/ridhoaddin/machine_learning.git
+   cd machine_learning
+   ```
+2. Install library yang dibutuhkan
+   ```bash
+   pip install numpy pandas matplotlib seaborn scikit-learn jupyter
+   ```
+3. Buka notebook
+   ```bash
+   jupyter notebook
+   ```
+   Atau upload file `.ipynb` ke [Google Colab](https://colab.research.google.com/) tanpa perlu install apa pun.
 
-# Windows
-.venv\Scripts\activate
+> 💡 Beberapa notebook memakai dataset tertentu. Pastikan file datanya ada di folder yang sama atau sesuaikan path di dalam kode.
 
-# macOS/Linux
-source .venv/bin/activate
+---
 
-pip install -r requirements.txt
-jupyter notebook
-```
+<div align="center">
+⭐ Kalau repository ini membantu, silakan beri star!
+</div>
