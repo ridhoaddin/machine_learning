@@ -49,8 +49,8 @@ Materi dibagi menjadi dua jenis:
 
 ```
 machine_learning/
-├── Praktikum 01 – 11   → latihan praktikum (dasar sampai clustering)
-├── Mandiri 02 – 09     → tugas mandiri (statistik, regresi, tree, SVM, Naive Bayes)
+├── Praktikum 01 – 12   → latihan praktikum (dasar sampai clustering)
+├── Mandiri 02 – 12     → tugas mandiri (statistik, regresi, tree, SVM, Naive Bayes)
 └── README.md
 ```
 
